@@ -1,0 +1,97 @@
+# Example configuration for Ubuntu/Debian-style systems.
+# Most paths assume games were installed from distribution packages
+# and are available under /usr/games.
+#
+# Adjust paths for your operating system, package names, or custom installs.
+# supports_save:
+#   true  - ConsoleRunner creates a per-user save directory before launch.
+#   false - Game does not require per-user save data. The game binary can be run
+#           directly from your BBS configuration if preferred.
+#
+# supports_save is advisory.
+# true  = good candidate for BBSConsoleRunner per-user save handling
+# false = usually better launched directly from the BBS
+#
+# Format: game_name|path|supports_save|default_args
+#----------------------------------
+# Adventure / Interactive Fiction
+# ---------------------------------
+angband|/usr/games/angband|true|
+bsdgames-adventure|/usr/games/bsdgames-adventure|false|
+cataclysm-dda|/usr/games/cataclysm|true|--basepath ~/.cataclysm --chdir
+crawl|/usr/games/crawl|true|
+rogue|/usr/games/rogue|true|
+nethack|/usr/games/nethack|true|
+phantasia|/usr/games/phantasia|true|
+#----------------------------------
+# Arcade / Action
+#----------------------------------
+moon-buggy|/usr/games/moon-buggy|false|
+nInvaders|/usr/games/ninvaders|false|
+nudoku|/usr/games/nudoku|true|
+nsnake|/usr/games/nsnake|false|
+snake|/usr/games/snake|false|
+pacman4console|/usr/games/pacman4console|false|
+vitetris|/usr/games/vitetris|false|--no-score|
+worms|/usr/games/worms|false|
+worm|/usr/games/worm|false|
+wump|/usr/games/wump|false|
+zoom|/usr/games/zoom|false|
+hack|/usr/games/hack|true|
+greed|/usr/games/greed|false|
+#----------------------------------
+# Strategy / Board / Card
+#----------------------------------
+backgammon|/usr/games/backgammon|true|
+teachgammon|/usr/games/teachgammon|false|
+caesar|/usr/games/caesar|false|
+canfield|/usr/games/canfield|true|
+gomoku|/usr/games/gomoku|true|
+monop|/usr/games/monop|true|
+bcd|/usr/games/bcd|false|
+countmail|/usr/games/countmail|false|
+cfscores|/usr/games/cfscores|false|
+#----------------------------------
+# Puzzle / Logic / Trivia
+#----------------------------------
+arithmetic|/usr/games/arithmetic|false|
+fortune|/usr/games/fortune|false|
+quiz|/usr/games/quiz|false|
+random|/usr/games/random|false|
+mille|/usr/games/mille|true|
+primes|/usr/games/primes|false|
+rot13|/usr/games/rot13|false|
+nbcheckers|/usr/games/nbcheckers|true|
+nbfifteen|/usr/games/nbfifteen|true|
+nbmemoblocks|/usr/games/nbmemoblocks|true|
+nbmiketron|/usr/games/nbmiketron|true|
+nbmines|/usr/games/nbmines|true|
+nbpipes|/usr/games/nbpipes|true|
+nbredsquare|/usr/games/nbredsquare|true|
+nbreversi|/usr/games/nbreversi|true|
+nbjewels|/usr/games/nbjewels|true|
+nbtugow|/usr/games/nbtugow|true|
+nbnbsdgames|/usr/games/nbnbsdgames|true|
+#----------------------------------
+# Educational / Misc
+#----------------------------------
+atc|/usr/games/atc|false|
+dab|/usr/games/dab|false|
+morse|/usr/games/morse|false|
+rain|/usr/games/rain|false|
+ppt|/usr/games/ppt|false|
+sail|/usr/games/sail|true|
+trek|/usr/games/trek|true|
+robots|/usr/games/robots|false|
+pig|/usr/games/pig|false|
+pom|/usr/games/pom|false|
+hunt|/usr/games/hunt|false|
+snscore|/usr/games/snscore|false|
+wtf|/usr/games/wtf|false|
+jzexe|/usr/games/jzexe|false|
+jzip|/usr/games/jzip|false|
+jzip-launcher|/usr/games/jzip-launcher|false|
+gnuchess|/usr/games/gnuchess|true|--xboard
+gnuchessu|/usr/games/gnuchessu|true|--xboard
+gnuchessx|/usr/games/gnuchessx|true|--xboard
+tetris-bsd|/usr/games/tetris-bsd|false|
